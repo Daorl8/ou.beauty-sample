@@ -27,7 +27,7 @@
   "url": "https://ou-beauty-sample.lgt3232.workers.dev/",
   "image": "https://ou-beauty-sample.lgt3232.workers.dev/og-ou.jpg",
   "telephone": "+82-507-1435-9666",
-  "priceRange": "35,000원 - 65,000원",
+  "priceRange": "30,000원 - 65,000원",
   "address": { "@type": "PostalAddress", "streetAddress": "명덕로28길 24 1층 101호", "addressLocality": "남구", "addressRegion": "대구광역시", "addressCountry": "KR" },
   "geo": { "@type": "GeoCoordinates", "latitude": 35.8553583, "longitude": 128.5850987 },
   "openingHoursSpecification": [
@@ -113,9 +113,8 @@ section[id]{ scroll-margin-top:112px; }
 
 /* 메뉴 이름 띠 */
 .ticker{ background:var(--latte); }
-.ticker ul{ list-style:none; margin:0; padding:14px 0; display:flex; flex-wrap:wrap; justify-content:center; gap:6px 22px; }
+.ticker ul{ list-style:none; margin:0; padding:14px 0; display:flex; flex-wrap:wrap; justify-content:center; gap:6px clamp(22px,3.4vw,44px); }
 .ticker li{ font-family:var(--serif); font-style:italic; font-size:clamp(1.15rem,2.6vw,1.5rem); white-space:nowrap; }
-.ticker li + li::before{ content:""; display:inline-block; width:6px; height:6px; margin-right:22px; vertical-align:.25em; background:var(--brown); transform:rotate(45deg); }
 
 /* 섹션 머리 */
 .sec{ padding:clamp(80px,11vw,128px) 0 0; }
@@ -192,7 +191,6 @@ section[id]{ scroll-margin-top:112px; }
 .js .reveal.is-in{ opacity:1; transform:none; }
 @media (prefers-reduced-motion:reduce){ .js .reveal{ transform:none; transition:opacity .4s ease; } }
 
-@media (max-width:639.98px){ .ticker li + li::before{ display:none; } }
 @media (min-width:640px){
   .looks{ grid-template-columns:repeat(3,minmax(0,1fr)); gap:14px; }
   .menu-grid{ grid-template-columns:repeat(2,minmax(0,1fr)); column-gap:clamp(32px,5vw,64px); }
@@ -254,8 +252,8 @@ section[id]{ scroll-margin-top:112px; }
     </div>
   </section>
 
-  <div class="ticker" aria-label="시술 메뉴">
-    <ul>
+  <div class="ticker">
+    <ul aria-label="시술 메뉴">
       <li>Lash perm</li><li>Perm point</li><li>Classic</li><li>Mascara lash</li><li>Anime lash</li><li>Dual perm</li>
     </ul>
   </div>
