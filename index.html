@@ -43,15 +43,15 @@
 @font-face{ font-family:"OU Serif"; font-style:italic; font-weight:400; font-display:swap; src:url("ou-bodoni-italic-v01.woff2") format("woff2"); }
 @font-face{ font-family:"OU Sans"; font-style:normal; font-weight:300 700; font-display:swap; src:url("ou-pretendard-v01.woff2") format("woff2"); }
 
-/* 오유뷰티 · "Lash Editorial" — 크림 바탕 + 먹색 큰 세리프 + 체리 한 가지 · 인스타 콜라주 그대로 */
+/* 오유뷰티 · "Lash Editorial" — 크림 바탕 + 먹색 큰 세리프 + 코코아 브라운 한 가지 · 인스타 콜라주 그대로 */
 :root{
   --cream:#F6F1EA;
   --paper:#EEE5DA;      /* 띠 */
   --ink:#1B1616;
   --soft:#5A4F4B;
   --line:#DDD1C4;
-  --cherry:#A8213A;     /* 포인트 글자 · 버튼 */
-  --blush:#F2D7D5;      /* 장식 */
+  --brown:#7A4E36;      /* 포인트 글자 · 버튼(크림 6.3 · 띠 5.7 · 흰 글자 7.1) */
+  --latte:#E6D6C4;      /* 메뉴 이름 띠 */
   --serif:"OU Serif", "OU Sans", serif;
   --sans:"OU Sans", system-ui, -apple-system, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
   --r:2px;
@@ -67,7 +67,7 @@ h1,h2,h3{ margin:0; }
 .nw{ white-space:nowrap; }
 .wrap{ width:100%; max-width:1200px; margin:0 auto; padding:0 var(--gut); }
 section[id]{ scroll-margin-top:112px; }
-:focus-visible{ outline:2px solid var(--cherry); outline-offset:3px; }
+:focus-visible{ outline:2px solid var(--brown); outline-offset:3px; }
 .skip{ position:absolute; left:-9999px; top:8px; background:var(--ink); color:#fff; padding:8px 12px; z-index:300; }
 .skip:focus{ left:8px; }
 .it{ font-family:var(--serif); font-style:italic; font-weight:400; }
@@ -75,10 +75,10 @@ section[id]{ scroll-margin-top:112px; }
 /* 버튼 */
 .btn{ display:inline-flex; align-items:center; justify-content:center; gap:8px; min-height:48px; padding:.8em 1.4em; border:1px solid var(--ink); border-radius:var(--r); font-size:.95rem; font-weight:600; transition:background .25s ease, color .25s ease, border-color .25s ease; }
 .btn.dark{ background:var(--ink); color:#fff; }
-.btn.cherry{ background:var(--cherry); border-color:var(--cherry); color:#fff; }
+.btn.brown{ background:var(--brown); border-color:var(--brown); color:#fff; }
 .btn.line{ background:transparent; color:var(--ink); }
 .btn svg{ width:17px; height:17px; flex:none; }
-@media (hover:hover){ .btn.dark:hover{ background:#000; } .btn.cherry:hover{ background:#8A1A2F; border-color:#8A1A2F; } .btn.line:hover{ background:var(--ink); color:#fff; } }
+@media (hover:hover){ .btn.dark:hover{ background:#000; } .btn.brown:hover{ background:#5E3B28; border-color:#5E3B28; } .btn.line:hover{ background:var(--ink); color:#fff; } }
 .btns{ display:flex; flex-wrap:wrap; gap:10px; }
 
 /* 헤더 */
@@ -88,7 +88,7 @@ section[id]{ scroll-margin-top:112px; }
 .logo small{ font-family:var(--sans); font-size:.74rem; letter-spacing:0; color:var(--soft); margin-left:8px; }
 .nav{ display:flex; align-items:center; gap:clamp(14px,1.8vw,28px); }
 .nav a:not(.btn){ font-family:var(--serif); font-style:italic; font-size:1.05rem; color:var(--soft); white-space:nowrap; }
-@media (hover:hover){ .nav a:not(.btn):hover{ color:var(--cherry); } }
+@media (hover:hover){ .nav a:not(.btn):hover{ color:var(--brown); } }
 .nav .btn{ min-height:40px; padding:.45em 1em; font-size:.86rem; white-space:nowrap; }
 .snav{ display:flex; gap:20px; overflow-x:auto; padding:0 var(--gut) 10px; scrollbar-width:none; }
 .snav::-webkit-scrollbar{ display:none; }
@@ -97,9 +97,9 @@ section[id]{ scroll-margin-top:112px; }
 /* 히어로: 잡지 표지 + 콜라주 */
 .hero .grid{ display:grid; gap:36px; align-items:center; padding-top:clamp(36px,6vw,80px); padding-bottom:clamp(56px,8vw,110px); }
 .hero .kicker{ display:flex; align-items:center; gap:10px; font-size:.86rem; font-weight:600; letter-spacing:.14em; text-transform:uppercase; color:var(--soft); }
-.hero .kicker::before{ content:""; width:28px; height:1px; background:var(--cherry); }
+.hero .kicker::before{ content:""; width:28px; height:1px; background:var(--brown); }
 .hero h1{ margin-top:18px; font-family:var(--serif); font-weight:400; font-size:clamp(3.2rem,10.5vw,7.4rem); line-height:.92; letter-spacing:-.02em; }
-.hero h1 .it{ color:var(--cherry); }
+.hero h1 .it{ color:var(--brown); }
 .hero h1 span{ display:block; white-space:nowrap; }
 .hero .lead{ margin-top:26px; font-size:clamp(1.05rem,2.4vw,1.22rem); font-weight:500; line-height:1.65; max-width:28em; text-wrap:balance; }
 .hero .sub{ margin-top:10px; color:var(--soft); text-wrap:balance; }
@@ -109,13 +109,13 @@ section[id]{ scroll-margin-top:112px; }
 .collage .pic{ position:absolute; width:40%; aspect-ratio:4/5; object-fit:cover; border:6px solid var(--cream); border-radius:var(--r); box-shadow:0 14px 30px rgba(27,22,22,.14); }
 .collage .pic1{ right:0; top:12%; transform:rotate(3deg); }
 .collage .pic2{ right:9%; bottom:0; transform:rotate(-4deg); }
-.collage .tag{ position:absolute; left:4%; bottom:6%; font-family:var(--serif); font-style:italic; font-size:clamp(1.4rem,3.4vw,2rem); color:var(--cherry); background:var(--cream); padding:2px 12px; border-radius:var(--r); }
+.collage .tag{ position:absolute; left:4%; bottom:6%; font-family:var(--serif); font-style:italic; font-size:clamp(1.4rem,3.4vw,2rem); color:var(--brown); background:var(--cream); padding:2px 12px; border-radius:var(--r); }
 
 /* 메뉴 이름 띠 */
-.ticker{ border-top:1px solid var(--ink); border-bottom:1px solid var(--ink); background:var(--blush); }
+.ticker{ border-top:1px solid var(--ink); border-bottom:1px solid var(--ink); background:var(--latte); }
 .ticker ul{ list-style:none; margin:0; padding:14px 0; display:flex; flex-wrap:wrap; justify-content:center; gap:6px 22px; }
 .ticker li{ font-family:var(--serif); font-style:italic; font-size:clamp(1.15rem,2.6vw,1.5rem); white-space:nowrap; }
-.ticker li + li::before{ content:""; display:inline-block; width:6px; height:6px; margin-right:22px; vertical-align:.25em; background:var(--cherry); transform:rotate(45deg); }
+.ticker li + li::before{ content:""; display:inline-block; width:6px; height:6px; margin-right:22px; vertical-align:.25em; background:var(--brown); transform:rotate(45deg); }
 
 /* 섹션 머리 */
 .sec{ padding:clamp(80px,11vw,128px) 0 0; }
@@ -123,13 +123,13 @@ section[id]{ scroll-margin-top:112px; }
 .head{ display:grid; gap:10px; margin-bottom:clamp(28px,4.5vw,48px); }
 .head .no{ font-size:.86rem; font-weight:600; letter-spacing:.14em; text-transform:uppercase; color:var(--soft); }
 .head h2{ font-family:var(--serif); font-weight:400; font-size:clamp(2.4rem,6.6vw,4.4rem); line-height:1; letter-spacing:-.02em; text-wrap:balance; }
-.head h2 .it{ color:var(--cherry); }
+.head h2 .it{ color:var(--brown); }
 .head p:not([class]){ color:var(--soft); max-width:36em; text-wrap:balance; }
 
 /* 디자인 원칙 */
 .design{ display:grid; gap:32px; }
 .design .say{ font-size:clamp(1.15rem,2.6vw,1.45rem); font-weight:600; line-height:1.65; text-wrap:balance; }
-.design .say em{ font-style:normal; color:var(--cherry); }
+.design .say em{ font-style:normal; color:var(--brown); }
 .design .body p:not([class]){ color:var(--soft); text-wrap:balance; }
 .design .body p + p{ margin-top:10px; }
 .design .body .say + p{ margin-top:22px; }
@@ -153,7 +153,7 @@ section[id]{ scroll-margin-top:112px; }
 .plist dd{ margin:0; font-family:var(--serif); font-size:1.4rem; white-space:nowrap; font-variant-numeric:lining-nums; }
 .plist dd small{ font-family:var(--sans); font-size:.8rem; color:var(--soft); margin-left:2px; }
 .menu-grid h3.next{ margin-top:clamp(28px,4vw,44px); }
-.look-note a{ text-decoration:underline; text-decoration-color:var(--cherry); text-underline-offset:3px; }
+.look-note a{ text-decoration:underline; text-decoration-color:var(--brown); text-underline-offset:3px; }
 .pnote{ margin-top:18px; font-size:.9rem; color:var(--soft); }
 
 /* 예약 */
@@ -184,7 +184,7 @@ section[id]{ scroll-margin-top:112px; }
 /* 하단 바 */
 .quick{ position:fixed; left:0; right:0; bottom:0; z-index:60; display:grid; grid-template-columns:1.4fr 1fr 1fr; background:var(--ink); padding-bottom:env(safe-area-inset-bottom); }
 .quick a{ color:#fff; text-align:center; padding:16px 6px; font-size:.92rem; font-weight:600; border-left:1px solid #3A3232; }
-.quick a:first-child{ border-left:0; background:var(--cherry); }
+.quick a:first-child{ border-left:0; background:var(--brown); }
 .quick :focus-visible{ outline-color:#fff; outline-offset:-4px; }
 
 /* 리빌 */
@@ -223,7 +223,7 @@ section[id]{ scroll-margin-top:112px; }
     <a class="logo" href="#top" aria-label="오유뷰티 처음으로">OU BEAUTY<small>오유뷰티</small></a>
     <nav class="nav" aria-label="주요 메뉴">
       <a href="#design">Design</a><a href="#looks">Looks</a><a href="#menu">Menu</a><a href="#booking">Booking</a><a href="#visit">Visit</a>
-      <a class="btn cherry" href="https://m.place.naver.com/place/2000675246/home" target="_blank" rel="noopener">네이버 예약</a>
+      <a class="btn brown" href="https://m.place.naver.com/place/2000675246/home" target="_blank" rel="noopener">네이버 예약</a>
     </nav>
   </div>
   <nav class="snav" aria-label="섹션 바로가기">
@@ -240,7 +240,7 @@ section[id]{ scroll-margin-top:112px; }
         <p class="lead">고객님 눈매, 모량, 모질, 속눈썹 방향에 맞춰 <span class="nw">부담 없는 디자인으로</span></p>
         <p class="sub">대구 대명동 속눈썹펌 · 속눈썹연장 <span class="nw">오유뷰티</span></p>
         <div class="btns">
-          <a class="btn cherry" href="https://m.place.naver.com/place/2000675246/home" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-cal"/></svg>네이버 예약</a>
+          <a class="btn brown" href="https://m.place.naver.com/place/2000675246/home" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-cal"/></svg>네이버 예약</a>
           <a class="btn line" href="https://pf.kakao.com/_smxhnX" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-kakao"/></svg>카카오톡 상담</a>
         </div>
       </div>
@@ -342,7 +342,7 @@ section[id]{ scroll-margin-top:112px; }
             <p>네이버 플레이스에서 예약 가능 시간을 확인하실 수 있어요.</p>
           </div>
           <div class="btns">
-            <a class="btn cherry" href="https://m.place.naver.com/place/2000675246/home" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-cal"/></svg>네이버 예약</a>
+            <a class="btn brown" href="https://m.place.naver.com/place/2000675246/home" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-cal"/></svg>네이버 예약</a>
             <a class="btn line" href="https://pf.kakao.com/_smxhnX" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-kakao"/></svg>카카오톡 채널</a>
             <a class="btn line" href="tel:050714359666"><svg aria-hidden="true"><use href="#i-phone"/></svg>0507-1435-9666</a>
           </div>
