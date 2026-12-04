@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>오유뷰티 OU BEAUTY | 대구 대명동 속눈썹펌 · 속눈썹연장</title>
+<meta name="description" content="대구 남구 대명동, 남산역 2번 출구 도보 약 3분 오유뷰티. 속눈썹펌 · 펌포인트 · 클래식 · 마스카라 · 애니메래쉬 연장, 눈매 맞춤 1:1 디자인. 무료 상가주차 · 2인 동시시술 가능." />
+<meta name="theme-color" content="#F6F1EA" />
+<link rel="canonical" href="https://ou-beauty-sample.lgt3232.workers.dev/" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="오유뷰티" />
+<meta property="og:title" content="오유뷰티 OU BEAUTY · 대구 대명동 속눈썹" />
+<meta property="og:description" content="눈매, 모량, 모질, 속눈썹 방향에 맞춘 1:1 디자인." />
+<meta property="og:url" content="https://ou-beauty-sample.lgt3232.workers.dev/" />
+<meta property="og:image" content="https://ou-beauty-sample.lgt3232.workers.dev/og-ou.jpg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:locale" content="ko_KR" />
+<meta name="twitter:card" content="summary_large_image" />
+<link rel="icon" href="favicon.png" type="image/png" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BeautySalon",
+  "name": "오유뷰티",
+  "alternateName": "OU BEAUTY",
+  "url": "https://ou-beauty-sample.lgt3232.workers.dev/",
+  "image": "https://ou-beauty-sample.lgt3232.workers.dev/og-ou.jpg",
+  "telephone": "+82-507-1435-9666",
+  "priceRange": "35,000원 - 65,000원",
+  "address": { "@type": "PostalAddress", "streetAddress": "명덕로28길 24 1층 101호", "addressLocality": "남구", "addressRegion": "대구광역시", "addressCountry": "KR" },
+  "geo": { "@type": "GeoCoordinates", "latitude": 35.8553583, "longitude": 128.5850987 },
+  "openingHoursSpecification": [
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"], "opens": "10:00", "closes": "21:00" }
+  ],
+  "sameAs": ["https://www.instagram.com/ou.beauty_lash/", "https://blog.naver.com/hopemarketing", "https://pf.kakao.com/_smxhnX"]
+}
+</script>
+<link rel="preload" as="font" type="font/woff2" href="ou-bodoni-v01.woff2" crossorigin />
+<script>document.documentElement.className+=' js';</script>
+<style>
+@font-face{ font-family:"OU Serif"; font-style:normal; font-weight:400; font-display:swap; src:url("ou-bodoni-v01.woff2") format("woff2"); }
+@font-face{ font-family:"OU Serif"; font-style:italic; font-weight:400; font-display:swap; src:url("ou-bodoni-italic-v01.woff2") format("woff2"); }
+@font-face{ font-family:"OU Sans"; font-style:normal; font-weight:300 700; font-display:swap; src:url("ou-pretendard-v01.woff2") format("woff2"); }
+
+/* 오유뷰티 · "Lash Editorial" — 크림 바탕 + 먹색 큰 세리프 + 체리 한 가지 · 인스타 콜라주 그대로 */
+:root{
+  --cream:#F6F1EA;
+  --paper:#EEE5DA;      /* 띠 */
+  --ink:#1B1616;
+  --soft:#5A4F4B;
+  --line:#DDD1C4;
+  --cherry:#A8213A;     /* 포인트 글자 · 버튼 */
+  --blush:#F2D7D5;      /* 장식 */
+  --serif:"OU Serif", "OU Sans", serif;
+  --sans:"OU Sans", system-ui, -apple-system, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+  --r:2px;
+  --gut:clamp(20px,5vw,56px);
+}
+*,*::before,*::after{ box-sizing:border-box; }
+html{ -webkit-text-size-adjust:100%; }
+body{ margin:0; background:var(--cream); color:var(--ink); font-family:var(--sans); font-size:16px; line-height:1.75; letter-spacing:-.01em; word-break:keep-all; overflow-wrap:break-word; -webkit-font-smoothing:antialiased; }
+img{ display:block; max-width:100%; height:auto; }
+a{ color:inherit; text-decoration:none; }
+p{ margin:0; }
+h1,h2,h3{ margin:0; }
+.nw{ white-space:nowrap; }
+.wrap{ width:100%; max-width:1200px; margin:0 auto; padding:0 var(--gut); }
+section[id]{ scroll-margin-top:112px; }
+:focus-visible{ outline:2px solid var(--cherry); outline-offset:3px; }
+.skip{ position:absolute; left:-9999px; top:8px; background:var(--ink); color:#fff; padding:8px 12px; z-index:300; }
+.skip:focus{ left:8px; }
+.it{ font-family:var(--serif); font-style:italic; font-weight:400; }
+
+/* 버튼 */
+.btn{ display:inline-flex; align-items:center; justify-content:center; gap:8px; min-height:48px; padding:.8em 1.4em; border:1px solid var(--ink); border-radius:var(--r); font-size:.95rem; font-weight:600; transition:background .25s ease, color .25s ease, border-color .25s ease; }
+.btn.dark{ background:var(--ink); color:#fff; }
+.btn.cherry{ background:var(--cherry); border-color:var(--cherry); color:#fff; }
+.btn.line{ background:transparent; color:var(--ink); }
+.btn svg{ width:17px; height:17px; flex:none; }
+@media (hover:hover){ .btn.dark:hover{ background:#000; } .btn.cherry:hover{ background:#8A1A2F; border-color:#8A1A2F; } .btn.line:hover{ background:var(--ink); color:#fff; } }
+.btns{ display:flex; flex-wrap:wrap; gap:10px; }
+
+/* 헤더 */
+.site-head{ position:sticky; top:0; z-index:50; background:var(--cream); border-bottom:1px solid var(--line); }
+.site-head .bar{ display:flex; align-items:center; justify-content:space-between; gap:16px; height:66px; }
+.logo{ font-family:var(--serif); font-size:1.5rem; letter-spacing:.12em; white-space:nowrap; line-height:1; }
+.logo small{ font-family:var(--sans); font-size:.74rem; letter-spacing:0; color:var(--soft); margin-left:8px; }
+.nav{ display:flex; align-items:center; gap:clamp(14px,1.8vw,28px); }
+.nav a:not(.btn){ font-family:var(--serif); font-style:italic; font-size:1.05rem; color:var(--soft); white-space:nowrap; }
+@media (hover:hover){ .nav a:not(.btn):hover{ color:var(--cherry); } }
+.nav .btn{ min-height:40px; padding:.45em 1em; font-size:.86rem; white-space:nowrap; }
+.snav{ display:flex; gap:20px; overflow-x:auto; padding:0 var(--gut) 10px; scrollbar-width:none; }
+.snav::-webkit-scrollbar{ display:none; }
+.snav a{ flex:none; font-family:var(--serif); font-style:italic; font-size:1rem; color:var(--soft); }
+
+/* 히어로: 잡지 표지 + 콜라주 */
+.hero .grid{ display:grid; gap:36px; align-items:center; padding-top:clamp(36px,6vw,80px); padding-bottom:clamp(56px,8vw,110px); }
+.hero .kicker{ display:flex; align-items:center; gap:10px; font-size:.86rem; font-weight:600; letter-spacing:.14em; text-transform:uppercase; color:var(--soft); }
+.hero .kicker::before{ content:""; width:28px; height:1px; background:var(--cherry); }
+.hero h1{ margin-top:18px; font-family:var(--serif); font-weight:400; font-size:clamp(3.2rem,10.5vw,7.4rem); line-height:.92; letter-spacing:-.02em; }
+.hero h1 .it{ color:var(--cherry); }
+.hero h1 span{ display:block; white-space:nowrap; }
+.hero .lead{ margin-top:26px; font-size:clamp(1.05rem,2.4vw,1.22rem); font-weight:500; line-height:1.65; max-width:28em; text-wrap:balance; }
+.hero .sub{ margin-top:10px; color:var(--soft); text-wrap:balance; }
+.hero .btns{ margin-top:28px; }
+.collage{ position:relative; margin:0 0 0 auto; width:min(100%,520px); padding:0 0 18% 0; }
+.collage .main{ width:78%; aspect-ratio:4/5; object-fit:cover; border-radius:var(--r); }
+.collage .pic{ position:absolute; width:40%; aspect-ratio:4/5; object-fit:cover; border:6px solid var(--cream); border-radius:var(--r); box-shadow:0 14px 30px rgba(27,22,22,.14); }
+.collage .pic1{ right:0; top:12%; transform:rotate(3deg); }
+.collage .pic2{ right:9%; bottom:0; transform:rotate(-4deg); }
+.collage .tag{ position:absolute; left:4%; bottom:6%; font-family:var(--serif); font-style:italic; font-size:clamp(1.4rem,3.4vw,2rem); color:var(--cherry); background:var(--cream); padding:2px 12px; border-radius:var(--r); }
+
+/* 메뉴 이름 띠 */
+.ticker{ border-top:1px solid var(--ink); border-bottom:1px solid var(--ink); background:var(--blush); }
+.ticker ul{ list-style:none; margin:0; padding:14px 0; display:flex; flex-wrap:wrap; justify-content:center; gap:6px 22px; }
+.ticker li{ font-family:var(--serif); font-style:italic; font-size:clamp(1.15rem,2.6vw,1.5rem); white-space:nowrap; }
+.ticker li + li::before{ content:""; display:inline-block; width:6px; height:6px; margin-right:22px; vertical-align:.25em; background:var(--cherry); transform:rotate(45deg); }
+
+/* 섹션 머리 */
+.sec{ padding:clamp(80px,11vw,128px) 0 0; }
+.band{ background:var(--paper); padding-bottom:clamp(80px,11vw,128px); margin-top:clamp(80px,11vw,128px); }
+.head{ display:grid; gap:10px; margin-bottom:clamp(28px,4.5vw,48px); }
+.head .no{ font-size:.86rem; font-weight:600; letter-spacing:.14em; text-transform:uppercase; color:var(--soft); }
+.head h2{ font-family:var(--serif); font-weight:400; font-size:clamp(2.4rem,6.6vw,4.4rem); line-height:1; letter-spacing:-.02em; text-wrap:balance; }
+.head h2 .it{ color:var(--cherry); }
+.head p:not([class]){ color:var(--soft); max-width:36em; text-wrap:balance; }
+
+/* 디자인 원칙 */
+.design{ display:grid; gap:32px; }
+.design .say{ font-size:clamp(1.15rem,2.6vw,1.45rem); font-weight:600; line-height:1.65; text-wrap:balance; }
+.design .say em{ font-style:normal; color:var(--cherry); }
+.design .body p:not([class]){ color:var(--soft); text-wrap:balance; }
+.design .body p + p{ margin-top:10px; }
+.design .body .say + p{ margin-top:22px; }
+.facts{ list-style:none; margin:28px 0 0; padding:0; display:flex; flex-wrap:wrap; gap:8px; }
+.facts li{ padding:7px 14px; border:1px solid var(--ink); border-radius:var(--r); font-size:.92rem; font-weight:600; }
+
+/* 룩 */
+.looks{ list-style:none; margin:0; padding:0; display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px; }
+.looks li{ margin:0; }
+.looks img{ width:100%; aspect-ratio:4/5; object-fit:cover; border-radius:var(--r); }
+.look-note{ margin-top:16px; font-size:.9rem; color:var(--soft); }
+
+/* 메뉴 · 가격 */
+.menu-grid{ display:grid; gap:clamp(28px,4vw,48px); }
+.menu-grid h3{ display:flex; align-items:baseline; gap:12px; padding-bottom:12px; border-bottom:1px solid var(--ink); font-family:var(--serif); font-weight:400; font-size:1.7rem; line-height:1.1; }
+.menu-grid h3 small{ font-family:var(--sans); font-size:.86rem; font-weight:600; color:var(--soft); }
+.plist{ margin:0; }
+.plist .row{ display:flex; align-items:baseline; justify-content:space-between; gap:14px; padding:16px 0; border-bottom:1px solid var(--line); }
+.plist dt{ font-weight:700; }
+.plist dt small{ display:block; font-weight:400; font-size:.88rem; color:var(--soft); margin-top:2px; text-wrap:balance; }
+.plist dd{ margin:0; font-family:var(--serif); font-size:1.4rem; white-space:nowrap; font-variant-numeric:lining-nums; }
+.plist dd small{ font-family:var(--sans); font-size:.8rem; color:var(--soft); margin-left:2px; }
+.menu-grid h3.next{ margin-top:clamp(28px,4vw,44px); }
+.look-note a{ text-decoration:underline; text-decoration-color:var(--cherry); text-underline-offset:3px; }
+.pnote{ margin-top:18px; font-size:.9rem; color:var(--soft); }
+
+/* 예약 */
+.book{ display:grid; gap:28px; }
+.book .btns{ margin-top:4px; }
+.tips{ list-style:none; margin:0; padding:0; border-top:1px solid var(--ink); }
+.tips li{ display:grid; grid-template-columns:7.5em 1fr; gap:12px; padding:15px 0; border-bottom:1px solid var(--line); align-items:baseline; }
+.tips b{ font-weight:700; }
+.tips li > span{ color:var(--soft); font-size:.95rem; text-wrap:balance; }
+
+/* 오시는 길 */
+.visit{ display:grid; gap:30px; }
+.info{ margin:0; border-top:1px solid var(--ink); }
+.info .row{ display:grid; grid-template-columns:84px 1fr; gap:12px; padding:15px 0; border-bottom:1px solid var(--line); align-items:baseline; }
+.info dt{ font-family:var(--serif); font-style:italic; font-size:1.08rem; }
+.info dd{ margin:0; text-wrap:balance; }
+.info dd small{ display:block; margin-top:2px; font-size:.88rem; color:var(--soft); }
+.visit .btns{ margin-top:24px; }
+.mapframe{ width:100%; aspect-ratio:4/3; border:0; display:block; background:var(--paper); border-radius:var(--r); }
+
+/* 푸터 */
+.foot{ margin-top:clamp(90px,12vw,140px); border-top:1px solid var(--ink); padding:40px 0 120px; font-size:.86rem; color:var(--soft); }
+.foot .wrap{ display:grid; gap:14px; }
+.foot .logo{ color:var(--ink); }
+.foot p{ margin:0 0 6px; }
+.foot a{ text-decoration:underline; text-decoration-color:var(--line); text-underline-offset:3px; }
+
+/* 하단 바 */
+.quick{ position:fixed; left:0; right:0; bottom:0; z-index:60; display:grid; grid-template-columns:1.4fr 1fr 1fr; background:var(--ink); padding-bottom:env(safe-area-inset-bottom); }
+.quick a{ color:#fff; text-align:center; padding:16px 6px; font-size:.92rem; font-weight:600; border-left:1px solid #3A3232; }
+.quick a:first-child{ border-left:0; background:var(--cherry); }
+.quick :focus-visible{ outline-color:#fff; outline-offset:-4px; }
+
+/* 리빌 */
+.js .reveal{ opacity:0; transform:translateY(16px); transition:opacity .8s ease, transform .8s ease; }
+.js .reveal.is-in{ opacity:1; transform:none; }
+@media (prefers-reduced-motion:reduce){ .js .reveal{ transform:none; transition:opacity .4s ease; } }
+
+@media (min-width:640px){
+  .looks{ grid-template-columns:repeat(3,minmax(0,1fr)); gap:14px; }
+  .menu-grid{ grid-template-columns:repeat(2,minmax(0,1fr)); column-gap:clamp(32px,5vw,64px); }
+}
+@media (min-width:900px){
+  section[id]{ scroll-margin-top:78px; }
+  .snav{ display:none; }
+  .hero .grid{ grid-template-columns:1.05fr .95fr; gap:clamp(40px,6vw,88px); }
+  .hero h1{ font-size:clamp(3.6rem,6.6vw,7.4rem); }
+  .design{ grid-template-columns:.9fr 1.1fr; gap:clamp(40px,6vw,88px); align-items:start; }
+  .book{ grid-template-columns:.9fr 1.1fr; gap:clamp(40px,6vw,88px); align-items:start; }
+  .visit{ grid-template-columns:1fr 1.1fr; gap:clamp(40px,6vw,88px); align-items:center; }
+  .foot{ padding-bottom:44px; }
+  .quick{ display:none; }
+}
+@media (max-width:899.98px){ .nav a:not(.btn){ display:none; } }
+@media (max-width:419.98px){ .site-head .logo small{ display:none; } .snav{ gap:15px; } .tips li{ grid-template-columns:6.2em 1fr; } }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">본문 바로가기</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-kakao" viewBox="0 0 24 24"><path fill="currentColor" d="M12 3C6.5 3 2 6.5 2 10.8c0 2.8 1.9 5.2 4.7 6.6l-1 3.6c-.1.3.3.6.6.4l4.2-2.8c.5.1 1 .1 1.5.1 5.5 0 10-3.5 10-7.9S17.5 3 12 3z"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></symbol>
+  <symbol id="i-cal" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M4 6h16v14H4zM4 10h16M8 3v5M16 3v5"/></symbol>
+</svg>
+<header class="site-head">
+  <div class="wrap bar">
+    <a class="logo" href="#top" aria-label="오유뷰티 처음으로">OU BEAUTY<small>오유뷰티</small></a>
+    <nav class="nav" aria-label="주요 메뉴">
+      <a href="#design">Design</a><a href="#looks">Looks</a><a href="#menu">Menu</a><a href="#booking">Booking</a><a href="#visit">Visit</a>
+      <a class="btn cherry" href="https://m.place.naver.com/place/2000675246/home" target="_blank" rel="noopener">네이버 예약</a>
+    </nav>
+  </div>
+  <nav class="snav" aria-label="섹션 바로가기">
+    <a href="#design">Design</a><a href="#looks">Looks</a><a href="#menu">Menu</a><a href="#booking">Booking</a><a href="#visit">Visit</a>
+  </nav>
+</header>
+
+<main id="main">
+  <section class="hero" id="top" aria-labelledby="hero-h">
+    <div class="wrap grid">
+      <div class="reveal">
+        <p class="kicker">Daegu · Lash studio</p>
+        <h1 id="hero-h"><span>Lashes,</span><span class="it">made for</span><span>your eyes</span></h1>
+        <p class="lead">고객님 눈매, 모량, 모질, 속눈썹 방향에 맞춰 <span class="nw">부담 없는 디자인으로</span></p>
+        <p class="sub">대구 대명동 속눈썹펌 · 속눈썹연장 <span class="nw">오유뷰티</span></p>
+        <div class="btns">
+          <a class="btn cherry" href="https://m.place.naver.com/place/2000675246/home" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-cal"/></svg>네이버 예약</a>
+          <a class="btn line" href="https://pf.kakao.com/_smxhnX" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-kakao"/></svg>카카오톡 상담</a>
+        </div>
+      </div>
+      <figure class="collage reveal" aria-label="오유뷰티 속눈썹 시술 사진">
+        <img class="main" src="ou-hero.webp" alt="눈을 뜬 채 컬이 또렷하게 올라간 속눈썹 연장 클로즈업" width="960" height="1200" fetchpriority="high" />
+        <img class="pic pic1" src="ou-in1.webp" alt="가닥가닥 길이감이 보이는 속눈썹 연장 옆모습" width="480" height="600" />
+        <img class="pic pic2" src="ou-in2.webp" alt="정면에서 본 가닥 포인트 속눈썹" width="480" height="599" />
+        <span class="tag" aria-hidden="true">1:1 design</span>
+      </figure>
+    </div>
+  </section>
+
+  <div class="ticker" aria-label="시술 메뉴">
+    <ul>
+      <li>Lash perm</li><li>Perm point</li><li>Classic</li><li>Mascara lash</li><li>Anime lash</li><li>Dual perm</li>
+    </ul>
+  </div>
+
+  <section class="sec" id="design" aria-labelledby="design-h">
+    <div class="wrap">
+      <div class="design">
+        <div class="head reveal">
+          <p class="no">01 · Design</p>
+          <h2 id="design-h">Not more, <span class="it">just right</span></h2>
+        </div>
+        <div class="body reveal">
+          <p class="say">속눈썹은 무조건 많이 붙인다고 예쁜 게 아니라 고객님 눈매, 모량, 모질, 속눈썹 방향에 맞춰 <em>부담 없는 디자인</em>으로 시술하는 게 중요해요.</p>
+          <p>오유뷰티는 유지력과 착용감을 함께 생각해서 시술해드리고 있어요. 원장이 상담부터 시술까지 직접 도와드리고 있으며, 고객님 속눈썹 상태를 꼼꼼하게 확인한 뒤 자연스럽고 편안한 맞춤 시술로 진행해드리고 있어요.</p>
+          <p>평소 좋아하시는 메이크업이나 저장해 둔 속눈썹 사진을 가져오셔도 좋아요 :)</p>
+          <ul class="facts" aria-label="오유뷰티 이용 안내">
+            <li>원장 1:1 시술</li><li>당일시술 가능</li><li>2인 동시시술 가능</li><li>무료 상가주차</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="looks" aria-labelledby="looks-h">
+    <div class="wrap">
+      <div class="head reveal">
+        <p class="no">02 · Looks</p>
+        <h2 id="looks-h">Lash <span class="it">looks</span></h2>
+        <p>자연스러운 펌부터 가닥감이 또렷한 연장까지, 원하시는 분위기에 맞춰 과하지 않게 예쁘게 디자인해드립니다.</p>
+      </div>
+      <ul class="looks">
+        <li class="reveal"><img loading="lazy" src="ou-look1.webp" alt="눈을 감은 상태에서 본 풍성한 속눈썹 연장" width="640" height="800" /></li>
+        <li class="reveal"><img loading="lazy" src="ou-look2.webp" alt="한 올씩 결이 살아 있는 속눈썹 연장 옆모습" width="640" height="800" /></li>
+        <li class="reveal"><img loading="lazy" src="ou-look3.webp" alt="컬이 크게 말려 올라간 속눈썹 연장" width="640" height="800" /></li>
+        <li class="reveal"><img loading="lazy" src="ou-look4.webp" alt="눈을 뜬 정면에서 본 자연스러운 속눈썹" width="640" height="800" /></li>
+        <li class="reveal"><img loading="lazy" src="ou-look5.webp" alt="눈을 감은 상태의 촘촘한 속눈썹 라인" width="640" height="800" /></li>
+        <li class="reveal"><img loading="lazy" src="ou-look6.webp" alt="눈꼬리 쪽으로 길이감이 이어지는 속눈썹" width="640" height="800" /></li>
+      </ul>
+      <p class="look-note reveal">더 많은 시술 사진은 <a href="https://www.instagram.com/ou.beauty_lash/" target="_blank" rel="noopener">인스타그램 @ou.beauty_lash</a>에서 <span class="nw">볼 수 있어요.</span></p>
+    </div>
+  </section>
+
+  <section class="sec band" id="menu" aria-labelledby="menu-h">
+    <div class="wrap">
+      <div class="head reveal">
+        <p class="no">03 · Menu</p>
+        <h2 id="menu-h">Menu &amp; <span class="it">price</span></h2>
+      </div>
+      <div class="menu-grid">
+        <div class="reveal">
+          <h3>Extension <small>속눈썹 연장</small></h3>
+          <dl class="plist">
+            <div class="row"><dt>클래식 속눈썹 연장</dt><dd>45,000<small>원</small></dd></div>
+            <div class="row"><dt>특수컬 속눈썹연장</dt><dd>55,000<small>원</small></dd></div>
+            <div class="row"><dt>마스카라 속눈썹 연장</dt><dd>55,000<small>원</small></dd></div>
+            <div class="row"><dt>애니메래쉬 연장<small>가닥가닥 또렷하게 표현하는 연장 디자인</small></dt><dd>65,000<small>원</small></dd></div>
+            <div class="row"><dt>언더 연장</dt><dd>30,000<small>원</small></dd></div>
+          </dl>
+        </div>
+        <div class="reveal">
+          <h3>Perm <small>속눈썹펌</small></h3>
+          <dl class="plist">
+            <div class="row"><dt>속눈썹펌</dt><dd>35,000<small>원</small></dd></div>
+            <div class="row"><dt>펌 + 언더펌 (듀얼펌)</dt><dd>50,000<small>원</small></dd></div>
+            <div class="row"><dt>펌포인트<small>속눈썹펌과 부분 연장을 함께 하는 시술</small></dt><dd>60,000<small>원</small></dd></div>
+          </dl>
+          <h3 class="next">Add-on <small>추가</small></h3>
+          <dl class="plist">
+            <div class="row"><dt>영양추가</dt><dd>5,000<small>원</small></dd></div>
+            <div class="row"><dt>LED 추가</dt><dd>20,000<small>원</small></dd></div>
+          </dl>
+        </div>
+      </div>
+      <p class="pnote reveal">왁싱은 카카오톡으로 <span class="nw">문의해 주세요.</span></p>
+    </div>
+  </section>
+
+  <section class="sec" id="booking" aria-labelledby="booking-h">
+    <div class="wrap">
+      <div class="book">
+        <div class="reveal">
+          <div class="head">
+            <p class="no">04 · Booking</p>
+            <h2 id="booking-h">Book <span class="it">your lash</span></h2>
+            <p>네이버 플레이스에서 예약 가능 시간을 확인하실 수 있어요.</p>
+          </div>
+          <div class="btns">
+            <a class="btn cherry" href="https://m.place.naver.com/place/2000675246/home" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-cal"/></svg>네이버 예약</a>
+            <a class="btn line" href="https://pf.kakao.com/_smxhnX" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-kakao"/></svg>카카오톡 채널</a>
+            <a class="btn line" href="tel:050714359666"><svg aria-hidden="true"><use href="#i-phone"/></svg>0507-1435-9666</a>
+          </div>
+        </div>
+        <ul class="tips reveal" aria-label="예약 및 매장 이용 안내">
+          <li><b>당일 예약</b><span>당일 예약이나 영업시간 외 시술은 가능 여부를 미리 문의해 주세요.</span></li>
+          <li><b>2인 동시 시술</b><span>친구나 가족과 함께 받으실 경우 예약 전에 동시 시술 가능 시간을 확인해 주세요.</span></li>
+          <li><b>펌포인트 <span class="nw">+ 언더펌</span></b><span>함께 원하시면 예약하실 때 말씀해 주세요.</span></li>
+          <li><b>대기석</b><span>예약 시간보다 조금 일찍 도착하시면 매장 안 대기석에서 편하게 기다리실 수 있어요.</span></li>
+          <li><b>반려동물 동반</b><span>함께 방문하실 예정이라면 예약 전에 미리 연락해 주세요.</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec band" id="visit" aria-labelledby="visit-h">
+    <div class="wrap">
+      <div class="head reveal">
+        <p class="no">05 · Visit</p>
+        <h2 id="visit-h">Find <span class="it">us</span></h2>
+      </div>
+      <div class="visit">
+        <div class="reveal">
+          <dl class="info">
+            <div class="row"><dt>Address</dt><dd>대구 남구 명덕로28길 24 <span class="nw">1층 101호</span><small>지번 주소는 대구 남구 대명동 1887-2입니다.</small></dd></div>
+            <div class="row"><dt>Hours</dt><dd>매일 <span class="nw">10:00 - 21:00</span></dd></div>
+            <div class="row"><dt>Subway</dt><dd>3호선 남산역 2번 출구 <span class="nw">도보 약 3분</span><small>1,3호선 명덕역 도보 약 10분 거리입니다.</small></dd></div>
+            <div class="row"><dt>Bus</dt><dd>남산역 정류장 하차 후 <span class="nw">도보 약 2분</span><small>계명대학교대명캠퍼스 정류장 하차 후 남산역 방면으로 도보 약 5~8분</small></dd></div>
+            <div class="row"><dt>Parking</dt><dd>무료 상가주차 가능<small>매장 건물 바로옆 상가주차장</small></dd></div>
+          </dl>
+          <div class="btns">
+            <a class="btn dark" href="https://map.naver.com/p/entry/place/2000675246" target="_blank" rel="noopener">네이버 지도</a>
+            <a class="btn line" href="tel:050714359666"><svg aria-hidden="true"><use href="#i-phone"/></svg>전화</a>
+          </div>
+        </div>
+        <iframe class="mapframe reveal" src="https://www.google.com/maps?q=35.8553583,128.5850987&amp;z=17&amp;output=embed" title="오유뷰티 위치 지도 · 대구 남구 명덕로28길 24" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p class="logo">OU BEAUTY</p>
+    <p>오유뷰티 · 대구 남구 명덕로28길 24 <span class="nw">1층 101호</span> · <a href="tel:050714359666">0507-1435-9666</a></p>
+    <p><a href="https://m.place.naver.com/place/2000675246/home" target="_blank" rel="noopener">네이버 예약</a> · <a href="https://pf.kakao.com/_smxhnX" target="_blank" rel="noopener">카카오톡 채널</a> · <span class="nw"><a href="https://www.instagram.com/ou.beauty_lash/" target="_blank" rel="noopener">@ou.beauty_lash</a></span> · <span class="nw"><a href="https://blog.naver.com/hopemarketing" target="_blank" rel="noopener">블로그</a></span></p>
+    <p>© OU BEAUTY</p>
+  </div>
+</footer>
+
+<nav class="quick" aria-label="빠른 연락">
+  <a href="https://m.place.naver.com/place/2000675246/home" target="_blank" rel="noopener">네이버 예약</a>
+  <a href="https://pf.kakao.com/_smxhnX" target="_blank" rel="noopener">카카오톡</a>
+  <a href="tel:050714359666">전화</a>
+</nav>
+
+<script>
+(function(){
+  /* 리빌 */
+  var items=[].slice.call(document.querySelectorAll('.reveal'));
+  var show=function(el){ el.classList.add('is-in'); };
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ show(e.target); io.unobserve(e.target); } }); }, {threshold:.06});
+    items.forEach(function(el){ io.observe(el); });
+  } else { items.forEach(show); }
+  setTimeout(function(){ items.forEach(show); }, 2400);
+
+  /* 앵커 이동(R-25) */
+  document.addEventListener('click',function(e){
+    var a=e.target.closest ? e.target.closest('a[href^="#"]') : null; if(!a) return;
+    var id=a.getAttribute('href'); if(id.length<2) return;
+    var el=document.querySelector(id); if(!el) return;
+    e.preventDefault();
+    var head=document.querySelector('.site-head'); var off=(head ? head.getBoundingClientRect().height : 0)+10;
+    var y0=window.pageYOffset, y1=(id==='#top') ? 0 : Math.max(0, el.getBoundingClientRect().top+y0-off);
+    var dur=650, s0=null, done=false;
+    function ease(p){ return p<.5 ? 4*p*p*p : 1-Math.pow(-2*p+2,3)/2; }
+    function stop(){ done=true; window.removeEventListener('wheel',stop); window.removeEventListener('touchstart',stop); }
+    function finish(){ stop(); if(id!=='#top'){ if(!el.hasAttribute('tabindex')){ el.setAttribute('tabindex','-1'); } el.focus({preventScroll:true}); } }
+    window.addEventListener('wheel',stop,{passive:true}); window.addEventListener('touchstart',stop,{passive:true});
+    function step(ts){ if(done) return; if(s0===null) s0=ts; var p=Math.min((ts-s0)/dur,1); window.scrollTo(0, y0+(y1-y0)*ease(p)); if(p<1){ requestAnimationFrame(step); } else { finish(); } }
+    requestAnimationFrame(step);
+    setTimeout(function(){ if(!done){ window.scrollTo(0,y1); finish(); } }, dur+300);
+    if(history.pushState){ history.pushState(null,'',id); }
+  });
+})();
+</script>
+</body>
+</html>
